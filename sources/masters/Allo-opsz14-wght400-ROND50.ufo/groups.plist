@@ -955,6 +955,7 @@
       <string>tcedilla</string>
       <string>tcaron</string>
       <string>tcommaaccent</string>
+      <string>pi</string>
       <string>t_t</string>
       <string>f_t</string>
       <string>t_t_t</string>
@@ -2041,6 +2042,7 @@
       <string>tcedilla</string>
       <string>tcaron</string>
       <string>tcommaaccent</string>
+      <string>pi</string>
       <string>tecyrillic</string>
       <string>hardsigncyrillic</string>
       <string>hardsigncyrillic.BGR</string>

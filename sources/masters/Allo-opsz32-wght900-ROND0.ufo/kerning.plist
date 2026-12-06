@@ -4658,6 +4658,8 @@
       <integer>-144</integer>
       <key>less.case</key>
       <integer>-144</integer>
+      <key>pi</key>
+      <integer>-136</integer>
       <key>public.kern2.A</key>
       <integer>30</integer>
       <key>public.kern2.C</key>
@@ -8369,6 +8371,8 @@
       <integer>5</integer>
       <key>ljecyrillic</key>
       <integer>72</integer>
+      <key>nine</key>
+      <integer>-17</integer>
       <key>ocyrillic</key>
       <integer>27</integer>
       <key>parenleft</key>
@@ -8453,7 +8457,7 @@
       <key>decyrillic.BGR</key>
       <integer>0</integer>
       <key>djecyrillic</key>
-      <integer>21</integer>
+      <integer>46</integer>
       <key>ecyrillic</key>
       <integer>0</integer>
       <key>escyrillic</key>
@@ -8477,15 +8481,15 @@
       <key>public.kern2.quotedblbase</key>
       <integer>-92</integer>
       <key>tshecyrillic</key>
-      <integer>21</integer>
+      <integer>46</integer>
       <key>underscore</key>
       <integer>-92</integer>
       <key>uni0450</key>
       <integer>0</integer>
       <key>yi-cy</key>
-      <integer>82</integer>
+      <integer>107</integer>
       <key>yi-cy.ss05</key>
-      <integer>82</integer>
+      <integer>107</integer>
     </dict>
     <key>slash</key>
     <dict>
@@ -8608,14 +8612,20 @@
     </dict>
     <key>three</key>
     <dict>
+      <key>afii10029</key>
+      <integer>0</integer>
+      <key>decyrillic</key>
+      <integer>14</integer>
       <key>djecyrillic</key>
-      <integer>36</integer>
+      <integer>59</integer>
+      <key>ljecyrillic</key>
+      <integer>10</integer>
       <key>tshecyrillic</key>
-      <integer>36</integer>
+      <integer>59</integer>
       <key>yi-cy</key>
-      <integer>98</integer>
+      <integer>121</integer>
       <key>yi-cy.ss05</key>
-      <integer>98</integer>
+      <integer>121</integer>
     </dict>
     <key>three.numr</key>
     <dict>
@@ -8706,15 +8716,15 @@
       <key>afii10049</key>
       <integer>4</integer>
       <key>djecyrillic</key>
-      <integer>67</integer>
+      <integer>57</integer>
       <key>iacyrillic</key>
       <integer>7</integer>
       <key>tshecyrillic</key>
-      <integer>67</integer>
+      <integer>57</integer>
       <key>yi-cy</key>
-      <integer>135</integer>
+      <integer>125</integer>
       <key>yi-cy.ss05</key>
-      <integer>135</integer>
+      <integer>125</integer>
     </dict>
     <key>two.numr</key>
     <dict>

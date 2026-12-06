@@ -4656,6 +4656,8 @@
       <integer>-91</integer>
       <key>Tbar</key>
       <integer>-115</integer>
+      <key>pi</key>
+      <integer>-138</integer>
       <key>public.kern2.A</key>
       <integer>46</integer>
       <key>public.kern2.C</key>
@@ -8401,6 +8403,8 @@
       <integer>0</integer>
       <key>ljecyrillic</key>
       <integer>16</integer>
+      <key>nine</key>
+      <integer>0</integer>
       <key>ocyrillic</key>
       <integer>-36</integer>
       <key>parenleft</key>
@@ -8638,7 +8642,13 @@
     </dict>
     <key>three</key>
     <dict>
+      <key>afii10029</key>
+      <integer>0</integer>
+      <key>decyrillic</key>
+      <integer>0</integer>
       <key>djecyrillic</key>
+      <integer>0</integer>
+      <key>ljecyrillic</key>
       <integer>0</integer>
       <key>one.foot</key>
       <integer>-22</integer>

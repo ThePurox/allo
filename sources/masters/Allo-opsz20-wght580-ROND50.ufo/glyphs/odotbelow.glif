@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="odotbelow" format="2">
-  <advance width="1183.64"/>
+  <advance width="1197.64"/>
   <unicode hex="1ECD"/>
   <anchor x="598.68" y="0.0" name="bottom"/>
   <anchor x="598.68" y="549.0" name="center"/>

@@ -130,4 +130,10 @@
       <point x="1045.7570180051562" y="1721.9722900390625"/>
     </contour>
   </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
 </glyph>

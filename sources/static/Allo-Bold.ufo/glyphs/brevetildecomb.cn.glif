@@ -75,4 +75,10 @@
       <point x="571.56" y="1632.2800000000002" type="curve"/>
     </contour>
   </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
 </glyph>

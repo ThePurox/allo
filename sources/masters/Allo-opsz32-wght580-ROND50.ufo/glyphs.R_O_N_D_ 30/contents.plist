@@ -176,6 +176,8 @@
     <string>oopen.glif</string>
     <key>ordfeminine</key>
     <string>ordfeminine.glif</string>
+    <key>pi</key>
+    <string>pi.glif</string>
     <key>question</key>
     <string>question.glif</string>
     <key>question.ss05</key>

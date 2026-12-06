@@ -8,4 +8,10 @@
     <component base="zero"/>
     <component base="_part.zeroslash" xOffset="9"/>
   </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
 </glyph>

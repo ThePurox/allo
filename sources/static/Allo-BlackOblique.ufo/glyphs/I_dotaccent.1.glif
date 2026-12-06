@@ -7,7 +7,7 @@
   <anchor x="962" y="0" name="ogonek"/>
   <anchor x="988" y="0" name="right"/>
   <anchor x="49" y="1490" name="tonos"/>
-  <anchor x="505" y="1972" name="top"/>
+  <anchor x="427" y="1972" name="top"/>
   <outline>
     <contour>
       <point x="45.16309480682641" y="0.0" type="curve" smooth="yes"/>
@@ -56,18 +56,18 @@
       <point x="-29.22670791495019" y="0.00750382523983717"/>
     </contour>
     <contour>
-      <point x="895.6544771588551" y="1788.0" type="curve" smooth="yes"/>
-      <point x="911.8096900719578" y="1890.0"/>
-      <point x="837.7972141785697" y="1972.0"/>
-      <point x="728.7972141785697" y="1972.0" type="curve" smooth="yes"/>
-      <point x="620.7972141785697" y="1972.0"/>
-      <point x="519.8096900719578" y="1890.0"/>
-      <point x="503.6544771588551" y="1788.0" type="curve" smooth="yes"/>
-      <point x="487.49926424575233" y="1686.0"/>
-      <point x="562.5117401391403" y="1604.0"/>
-      <point x="670.5117401391403" y="1604.0" type="curve" smooth="yes"/>
-      <point x="779.5117401391403" y="1604.0"/>
-      <point x="879.4992642457523" y="1686.0"/>
+      <point x="817.6544771588551" y="1788.0" type="curve" smooth="yes"/>
+      <point x="833.8096900719578" y="1890.0"/>
+      <point x="759.7972141785697" y="1972.0"/>
+      <point x="650.7972141785697" y="1972.0" type="curve" smooth="yes"/>
+      <point x="542.7972141785697" y="1972.0"/>
+      <point x="441.8096900719578" y="1890.0"/>
+      <point x="425.6544771588551" y="1788.0" type="curve" smooth="yes"/>
+      <point x="409.4992642457524" y="1686.0"/>
+      <point x="484.51174013914033" y="1604.0"/>
+      <point x="592.5117401391403" y="1604.0" type="curve" smooth="yes"/>
+      <point x="701.5117401391403" y="1604.0"/>
+      <point x="801.4992642457523" y="1686.0"/>
     </contour>
   </outline>
 </glyph>

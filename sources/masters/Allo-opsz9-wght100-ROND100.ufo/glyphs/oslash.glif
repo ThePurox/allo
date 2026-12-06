@@ -11,4 +11,10 @@
     <component base="o" yOffset="2"/>
     <component base="_part.oslash" xOffset="-16" yOffset="2"/>
   </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
 </glyph>

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ocircumflexdotbelow.ss05" format="2">
-  <advance width="1231"/>
+  <advance width="1245"/>
   <anchor x="623" y="0" name="bottom"/>
   <anchor x="623" y="549" name="center"/>
   <anchor x="1201" y="547" name="ogonek"/>

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Idotbelow.1.ss05" format="2">
-  <advance width="646"/>
+  <advance width="569"/>
   <anchor x="323" y="0" name="bottom"/>
   <anchor x="323" y="768" name="cross"/>
   <anchor x="587" y="0" name="ogonek"/>
@@ -9,6 +9,6 @@
   <anchor x="323" y="1490" name="top"/>
   <outline>
     <component base="I.1"/>
-    <component base="dotbelow.ss05" xOffset="134"/>
+    <component base="dotbelow.ss05" xOffset="95"/>
   </outline>
 </glyph>

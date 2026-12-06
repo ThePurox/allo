@@ -1592,6 +1592,8 @@
     <string>perthousand.glif</string>
     <key>peso</key>
     <string>peso.glif</string>
+    <key>pi</key>
+    <string>pi.glif</string>
     <key>placeofinterestsign</key>
     <string>placeofinterestsign.glif</string>
     <key>plus</key>

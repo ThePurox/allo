@@ -4708,6 +4708,8 @@
       <integer>-26</integer>
       <key>less.case</key>
       <integer>-26</integer>
+      <key>pi</key>
+      <integer>-138</integer>
       <key>public.kern2.A</key>
       <integer>30</integer>
       <key>public.kern2.C</key>
@@ -8504,6 +8506,8 @@
       <integer>0</integer>
       <key>ljecyrillic</key>
       <integer>6</integer>
+      <key>nine</key>
+      <integer>0</integer>
       <key>ocyrillic</key>
       <real>-33.5</real>
       <key>parenleft</key>
@@ -8743,7 +8747,13 @@
     </dict>
     <key>three</key>
     <dict>
+      <key>afii10029</key>
+      <integer>0</integer>
+      <key>decyrillic</key>
+      <integer>0</integer>
       <key>djecyrillic</key>
+      <integer>0</integer>
+      <key>ljecyrillic</key>
       <integer>0</integer>
       <key>tshecyrillic</key>
       <integer>0</integer>

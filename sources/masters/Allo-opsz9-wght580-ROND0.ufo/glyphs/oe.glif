@@ -12,4 +12,10 @@
     <component base="o"/>
     <component base="e" xOffset="817.36"/>
   </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
 </glyph>

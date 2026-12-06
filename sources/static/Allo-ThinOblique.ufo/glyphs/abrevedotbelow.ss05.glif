@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="abrevedotbelow.ss05" format="2">
-  <advance width="1049"/>
+  <advance width="1056"/>
   <anchor x="520" y="0" name="bottom"/>
   <anchor x="868" y="0" name="ogonek"/>
   <anchor x="512" y="1532" name="top"/>

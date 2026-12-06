@@ -162,6 +162,8 @@
     <string>parenleft.glif</string>
     <key>parenright</key>
     <string>parenright.glif</string>
+    <key>pi</key>
+    <string>pi.glif</string>
     <key>question</key>
     <string>question.glif</string>
     <key>question.ss05</key>

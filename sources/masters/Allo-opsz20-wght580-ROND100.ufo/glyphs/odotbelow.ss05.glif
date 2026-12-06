@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="odotbelow.ss05" format="2">
-  <advance width="1183.64"/>
+  <advance width="1197.64"/>
   <anchor x="598.68" y="0.0" name="bottom"/>
   <anchor x="598.68" y="549.0" name="center"/>
   <anchor x="1130.6" y="544.44" name="ogonek"/>

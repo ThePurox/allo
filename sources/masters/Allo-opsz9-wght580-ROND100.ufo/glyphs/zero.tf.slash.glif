@@ -3,7 +3,13 @@
   <advance width="1323"/>
   <unicode hex="E07B"/>
   <outline>
-    <component base="zero.tf"/>
+    <component base="zero" xOffset="-15.65999999999999"/>
     <component base="_part.zeroslash" xOffset="-41.85999999999999"/>
   </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
 </glyph>

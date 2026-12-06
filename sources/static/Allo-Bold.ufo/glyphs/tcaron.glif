@@ -7,4 +7,10 @@
     <component base="t"/>
     <component base="commaaccentright.cn" xOffset="433.6600000000001" yOffset="72.0"/>
   </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
 </glyph>

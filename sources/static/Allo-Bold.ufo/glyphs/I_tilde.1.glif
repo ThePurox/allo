@@ -7,9 +7,9 @@
   <anchor x="885.1800000000001" y="0.0" name="ogonek"/>
   <anchor x="907.0400000000002" y="0.0" name="right"/>
   <anchor x="72.00000000000001" y="1490.0" name="tonos"/>
-  <anchor x="476.72" y="1919.46" name="top"/>
+  <anchor x="378.0200000000001" y="1919.46" name="top"/>
   <outline>
     <component base="I.1"/>
-    <component base="tildecomb" xOffset="-25.66" yOffset="372.0"/>
+    <component base="tildecomb" xOffset="-124.36" yOffset="372.0"/>
   </outline>
 </glyph>

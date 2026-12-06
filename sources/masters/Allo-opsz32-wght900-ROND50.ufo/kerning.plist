@@ -565,7 +565,7 @@
       <key>exclam.ss05</key>
       <integer>34</integer>
       <key>five</key>
-      <integer>14</integer>
+      <integer>24</integer>
       <key>four</key>
       <integer>0</integer>
       <key>ge-cy</key>
@@ -1581,7 +1581,7 @@
       <key>semicolon.ss05</key>
       <integer>11</integer>
       <key>six</key>
-      <integer>9</integer>
+      <integer>0</integer>
       <key>tecyrillic</key>
       <integer>27</integer>
       <key>tshecyrillic</key>
@@ -1664,7 +1664,7 @@
       <key>semicolon.ss05</key>
       <integer>9</integer>
       <key>six</key>
-      <integer>1</integer>
+      <integer>0</integer>
       <key>tecyrillic</key>
       <integer>36</integer>
       <key>tshecyrillic</key>
@@ -1780,7 +1780,7 @@
       <key>semicolon.ss05</key>
       <integer>17</integer>
       <key>six</key>
-      <integer>15</integer>
+      <integer>1</integer>
       <key>tecyrillic</key>
       <integer>33</integer>
       <key>tshecyrillic</key>
@@ -1933,7 +1933,7 @@
       <key>semicolon.ss05</key>
       <integer>15</integer>
       <key>six</key>
-      <integer>13</integer>
+      <integer>0</integer>
       <key>tecyrillic</key>
       <integer>31</integer>
       <key>tshecyrillic</key>
@@ -1978,7 +1978,7 @@
       <key>semicolon.ss05</key>
       <integer>11</integer>
       <key>six</key>
-      <integer>9</integer>
+      <integer>0</integer>
       <key>tecyrillic</key>
       <integer>27</integer>
       <key>tshecyrillic</key>
@@ -4169,7 +4169,7 @@
       <key>quoteleft.ss05</key>
       <integer>-127</integer>
       <key>six</key>
-      <integer>5</integer>
+      <integer>0</integer>
       <key>tecyrillic</key>
       <integer>0</integer>
       <key>zero</key>
@@ -4441,23 +4441,23 @@
     <key>nine</key>
     <dict>
       <key>afii10032</key>
-      <integer>9</integer>
+      <integer>0</integer>
       <key>afii10035</key>
-      <integer>12</integer>
+      <integer>0</integer>
       <key>afii10038</key>
-      <integer>16</integer>
+      <integer>2</integer>
       <key>afii10053</key>
-      <integer>13</integer>
+      <integer>0</integer>
       <key>djecyrillic</key>
-      <integer>14</integer>
+      <integer>5</integer>
       <key>one.foot</key>
       <integer>-50</integer>
       <key>tshecyrillic</key>
-      <integer>14</integer>
+      <integer>5</integer>
       <key>yi-cy</key>
-      <integer>78</integer>
+      <integer>69</integer>
       <key>yi-cy.ss05</key>
-      <integer>78</integer>
+      <integer>69</integer>
     </dict>
     <key>njecyrillic</key>
     <dict>
@@ -4658,6 +4658,8 @@
       <integer>-144</integer>
       <key>less.case</key>
       <integer>-144</integer>
+      <key>pi</key>
+      <integer>-137</integer>
       <key>public.kern2.A</key>
       <integer>30</integer>
       <key>public.kern2.C</key>
@@ -8316,7 +8318,7 @@
       <key>exclam.ss05</key>
       <integer>22</integer>
       <key>five</key>
-      <integer>3</integer>
+      <integer>13</integer>
       <key>four</key>
       <integer>-19</integer>
       <key>ge-cy</key>
@@ -8369,6 +8371,8 @@
       <integer>0</integer>
       <key>ljecyrillic</key>
       <integer>72</integer>
+      <key>nine</key>
+      <integer>-17</integer>
       <key>ocyrillic</key>
       <integer>-6</integer>
       <key>parenleft</key>
@@ -8400,7 +8404,7 @@
       <key>shchacyrillic.BGR</key>
       <integer>0</integer>
       <key>six</key>
-      <integer>-53</integer>
+      <integer>-59</integer>
       <key>slash</key>
       <integer>17</integer>
       <key>tecyrillic.BGR</key>
@@ -8453,7 +8457,7 @@
       <key>decyrillic.BGR</key>
       <integer>0</integer>
       <key>djecyrillic</key>
-      <integer>14</integer>
+      <integer>48</integer>
       <key>ecyrillic</key>
       <integer>0</integer>
       <key>escyrillic</key>
@@ -8477,15 +8481,15 @@
       <key>public.kern2.quotedblbase</key>
       <integer>-92</integer>
       <key>tshecyrillic</key>
-      <integer>14</integer>
+      <integer>48</integer>
       <key>underscore</key>
       <integer>-92</integer>
       <key>uni0450</key>
       <integer>0</integer>
       <key>yi-cy</key>
-      <integer>98</integer>
+      <integer>132</integer>
       <key>yi-cy.ss05</key>
-      <integer>98</integer>
+      <integer>132</integer>
     </dict>
     <key>slash</key>
     <dict>
@@ -8608,14 +8612,20 @@
     </dict>
     <key>three</key>
     <dict>
+      <key>afii10029</key>
+      <integer>0</integer>
+      <key>decyrillic</key>
+      <integer>0</integer>
       <key>djecyrillic</key>
-      <integer>28</integer>
+      <integer>51</integer>
+      <key>ljecyrillic</key>
+      <integer>0</integer>
       <key>tshecyrillic</key>
-      <integer>28</integer>
+      <integer>51</integer>
       <key>yi-cy</key>
-      <integer>100</integer>
+      <integer>123</integer>
       <key>yi-cy.ss05</key>
-      <integer>100</integer>
+      <integer>123</integer>
     </dict>
     <key>three.numr</key>
     <dict>
@@ -8706,15 +8716,15 @@
       <key>afii10049</key>
       <integer>0</integer>
       <key>djecyrillic</key>
-      <integer>53</integer>
+      <integer>44</integer>
       <key>iacyrillic</key>
       <integer>0</integer>
       <key>tshecyrillic</key>
-      <integer>53</integer>
+      <integer>44</integer>
       <key>yi-cy</key>
-      <integer>121</integer>
+      <integer>112</integer>
       <key>yi-cy.ss05</key>
-      <integer>121</integer>
+      <integer>112</integer>
     </dict>
     <key>two.numr</key>
     <dict>
@@ -9124,13 +9134,13 @@
       <key>seven</key>
       <integer>195</integer>
       <key>six</key>
-      <integer>69</integer>
+      <integer>59</integer>
       <key>three</key>
       <integer>74</integer>
       <key>tshecyrillic</key>
       <integer>297</integer>
       <key>two</key>
-      <integer>84</integer>
+      <integer>103</integer>
       <key>uni0400</key>
       <integer>169</integer>
       <key>uni0450</key>
@@ -9231,13 +9241,13 @@
       <key>seven</key>
       <integer>195</integer>
       <key>six</key>
-      <integer>69</integer>
+      <integer>59</integer>
       <key>three</key>
       <integer>74</integer>
       <key>tshecyrillic</key>
       <integer>297</integer>
       <key>two</key>
-      <integer>84</integer>
+      <integer>103</integer>
       <key>uni0400</key>
       <integer>169</integer>
       <key>uni0450</key>

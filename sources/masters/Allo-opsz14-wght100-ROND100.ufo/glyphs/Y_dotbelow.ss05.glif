@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Ydotbelow.ss05" format="2">
-  <advance width="1267"/>
+  <advance width="1263"/>
   <anchor x="639" y="0" name="bottom"/>
   <anchor x="641" y="438" name="cross"/>
   <anchor x="660" y="0" name="ogonek"/>

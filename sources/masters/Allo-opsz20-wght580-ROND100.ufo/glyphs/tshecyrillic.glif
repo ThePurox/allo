@@ -8,6 +8,13 @@
   <anchor x="818.8" y="0.0" name="lfthook"/>
   <anchor x="244.16" y="1490.0" name="top"/>
   <outline>
-    <component base="hbar"/>
+    <component base="h"/>
+    <component base="crossbar" xOffset="-137.36" yOffset="545.0"/>
   </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
 </glyph>

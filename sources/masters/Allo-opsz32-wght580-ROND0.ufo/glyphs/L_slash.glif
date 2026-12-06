@@ -11,4 +11,10 @@
     <component base="L" xOffset="99.68"/>
     <component base="slashshort.uc" xOffset="35.36" yOffset="153.52"/>
   </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
 </glyph>

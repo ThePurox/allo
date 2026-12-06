@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ecircumflexdotbelow" format="2">
-  <advance width="1247"/>
+  <advance width="1254"/>
   <unicode hex="1EC7"/>
   <anchor x="628" y="0" name="bottom"/>
   <anchor x="634" y="0" name="cedilla"/>

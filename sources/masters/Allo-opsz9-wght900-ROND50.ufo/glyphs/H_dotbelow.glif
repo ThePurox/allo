@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Hdotbelow" format="2">
-  <advance width="1538"/>
+  <advance width="1543"/>
   <unicode hex="1E24"/>
   <anchor x="771" y="0" name="bottom"/>
   <anchor x="304" y="0" name="cedilla"/>

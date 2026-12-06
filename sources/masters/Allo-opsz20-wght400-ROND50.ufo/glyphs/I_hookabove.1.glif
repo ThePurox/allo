@@ -10,6 +10,6 @@
   <anchor x="401" y="1490" name="top"/>
   <outline>
     <component base="I.1"/>
-    <component base="hookabovecomb" xOffset="149" yOffset="393"/>
+    <component base="hookabovecomb" xOffset="55" yOffset="393"/>
   </outline>
 </glyph>

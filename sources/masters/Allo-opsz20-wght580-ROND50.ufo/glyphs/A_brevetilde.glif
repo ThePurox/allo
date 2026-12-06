@@ -10,4 +10,10 @@
     <component base="A"/>
     <component base="brevetildecomb.cn" xOffset="296.48" yOffset="393.0"/>
   </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
 </glyph>

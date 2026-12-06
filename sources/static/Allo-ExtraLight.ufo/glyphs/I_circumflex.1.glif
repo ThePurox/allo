@@ -7,9 +7,9 @@
   <anchor x="687.0" y="0.0" name="ogonek"/>
   <anchor x="709.3333333333333" y="0.0" name="right"/>
   <anchor x="133.0" y="1490.0" name="tonos"/>
-  <anchor x="394.0" y="1933.3333333333335" name="top"/>
+  <anchor x="264.3333333333333" y="1933.3333333333335" name="top"/>
   <outline>
     <component base="I.1"/>
-    <component base="circumflexcomb" xOffset="-22.333333333333332" yOffset="372.0"/>
+    <component base="circumflexcomb" xOffset="-152.0" yOffset="372.0"/>
   </outline>
 </glyph>

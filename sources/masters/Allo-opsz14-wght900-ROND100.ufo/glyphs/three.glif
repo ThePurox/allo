@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="three" format="2">
-  <advance width="1340"/>
+  <advance width="1316"/>
   <unicode hex="0033"/>
   <anchor x="673" y="1490" name="top"/>
   <outline>

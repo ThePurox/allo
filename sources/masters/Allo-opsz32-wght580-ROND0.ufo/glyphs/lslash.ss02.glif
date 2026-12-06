@@ -6,4 +6,10 @@
     <component base="l.ss02" xOffset="57.08"/>
     <component base="slashshort.lc" xOffset="16.8" yOffset="7.199999999999999"/>
   </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
 </glyph>

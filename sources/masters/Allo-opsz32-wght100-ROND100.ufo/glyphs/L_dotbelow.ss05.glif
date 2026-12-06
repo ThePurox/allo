@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Ldotbelow.ss05" format="2">
-  <advance width="993"/>
+  <advance width="1005"/>
   <anchor x="544" y="0" name="bottom"/>
   <anchor x="314" y="745" name="cross"/>
   <anchor x="522" y="748" name="dot"/>

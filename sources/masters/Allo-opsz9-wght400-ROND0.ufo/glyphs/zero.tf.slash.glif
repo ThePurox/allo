@@ -5,7 +5,13 @@
   <anchor x="663" y="745" name="center"/>
   <anchor x="666" y="1490" name="top"/>
   <outline>
-    <component base="zero.tf"/>
+    <component base="zero" xOffset="-10"/>
     <component base="_part.zeroslash" xOffset="-2"/>
   </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
 </glyph>

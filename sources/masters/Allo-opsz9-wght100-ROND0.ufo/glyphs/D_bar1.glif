@@ -9,4 +9,10 @@
     <component base="D"/>
     <component base="crossbar_short.uc" xOffset="1"/>
   </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
 </glyph>

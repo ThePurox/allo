@@ -5,7 +5,43 @@
   <anchor x="631" y="745" name="center"/>
   <anchor x="631" y="1490" name="top"/>
   <outline>
-    <component base="zero"/>
-    <component base="_part.zeroslash" xOffset="5"/>
+    <contour>
+      <point x="1150.0" y="744.0" type="curve" smooth="yes"/>
+      <point x="1150.0" y="1208.0"/>
+      <point x="945.0" y="1510.0"/>
+      <point x="631.0" y="1510.0" type="curve" smooth="yes"/>
+      <point x="317.0" y="1510.0"/>
+      <point x="113.0" y="1208.0"/>
+      <point x="113.0" y="744.0" type="curve" smooth="yes"/>
+      <point x="113.0" y="280.0"/>
+      <point x="317.0" y="-20.0"/>
+      <point x="631.0" y="-20.0" type="curve" smooth="yes"/>
+      <point x="946.0" y="-20.0"/>
+      <point x="1150.0" y="280.0"/>
+    </contour>
+    <contour>
+      <point x="294.0" y="744.0" type="curve" smooth="yes"/>
+      <point x="294.0" y="1108.4000244140625"/>
+      <point x="426.70001220703125" y="1345.0"/>
+      <point x="631.0" y="1345.0" type="curve" smooth="yes"/>
+      <point x="701.4444580078125" y="1345.0"/>
+      <point x="763.4022216796875" y="1317.034423828125"/>
+      <point x="814.3824462890625" y="1265.5244140625" type="curve"/>
+      <point x="365.4282531738281" y="349.42633056640625" type="line"/>
+      <point x="319.5278625488281" y="450.3948059082031"/>
+      <point x="294.0" y="584.9625244140625"/>
+    </contour>
+    <contour>
+      <point x="897.4539184570312" y="1140.333251953125" type="line"/>
+      <point x="943.4308471679688" y="1038.8804931640625"/>
+      <point x="969.0" y="903.7156982421875"/>
+      <point x="969.0" y="744.0" type="curve" smooth="yes"/>
+      <point x="969.0" y="381.3999938964844"/>
+      <point x="835.9000244140625" y="146.0"/>
+      <point x="631.0" y="146.0" type="curve" smooth="yes"/>
+      <point x="560.9942016601562" y="146.0"/>
+      <point x="499.3954772949219" y="173.6399688720703"/>
+      <point x="448.6621398925781" y="224.56655883789062" type="curve"/>
+    </contour>
   </outline>
 </glyph>

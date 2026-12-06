@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Idotbelow.1.ss05" format="2">
-  <advance width="744"/>
+  <advance width="477"/>
   <anchor x="372" y="0" name="bottom"/>
   <anchor x="371" y="768" name="cross"/>
   <anchor x="633" y="0" name="ogonek"/>
@@ -55,18 +55,18 @@
       <point x="10.23218802032747" y="0.0004906452377326787"/>
     </contour>
     <contour>
-      <point x="287.33283673225753" y="-266.0" type="curve" smooth="yes"/>
-      <point x="291.4508321806955" y="-240.0"/>
-      <point x="274.77690542751077" y="-219.0"/>
-      <point x="248.77690542751077" y="-219.0" type="curve" smooth="yes"/>
-      <point x="222.77690542751077" y="-219.0"/>
-      <point x="198.4508321806955" y="-240.0"/>
-      <point x="194.33283673225753" y="-266.0" type="curve" smooth="yes"/>
-      <point x="190.21484128381962" y="-292.0"/>
-      <point x="207.88876803700435" y="-313.0"/>
-      <point x="233.88876803700435" y="-313.0" type="curve" smooth="yes"/>
-      <point x="259.88876803700435" y="-313.0"/>
-      <point x="283.2148412838196" y="-292.0"/>
+      <point x="153.3328367322576" y="-266.0" type="curve" smooth="yes"/>
+      <point x="157.4508321806955" y="-240.0"/>
+      <point x="140.77690542751077" y="-219.0"/>
+      <point x="114.77690542751078" y="-219.0" type="curve" smooth="yes"/>
+      <point x="88.77690542751078" y="-219.0"/>
+      <point x="64.45083218069551" y="-240.0"/>
+      <point x="60.332836732257576" y="-266.0" type="curve" smooth="yes"/>
+      <point x="56.21484128381964" y="-292.0"/>
+      <point x="73.88876803700437" y="-313.0"/>
+      <point x="99.88876803700437" y="-313.0" type="curve" smooth="yes"/>
+      <point x="125.88876803700437" y="-313.0"/>
+      <point x="149.21484128381962" y="-292.0"/>
     </contour>
   </outline>
 </glyph>

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="acircumflexdotbelow.1" format="2">
-  <advance width="1275.92"/>
+  <advance width="1295.92"/>
   <unicode hex="E037"/>
   <anchor x="631.16" y="0.0" name="bottom"/>
   <anchor x="1170.48" y="0.0" name="bottomr"/>

@@ -7,6 +7,13 @@
   <anchor x="654.16" y="1490.0" name="top"/>
   <anchor x="197.32" y="1490.0" name="topl"/>
   <outline>
-    <component base="Dbar1"/>
+    <component base="D" xOffset="87.44"/>
+    <component base="crossbar_short.uc" xOffset="-28.08"/>
   </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
 </glyph>

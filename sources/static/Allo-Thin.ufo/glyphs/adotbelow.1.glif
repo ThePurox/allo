@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="adotbelow.1" format="2">
-  <advance width="1162"/>
+  <advance width="1182"/>
   <unicode hex="E03F"/>
   <anchor x="586" y="0" name="bottom"/>
   <anchor x="974" y="0" name="bottomr"/>

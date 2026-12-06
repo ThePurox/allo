@@ -10,4 +10,10 @@
     <component base="C"/>
     <component base="cedillacomb" xOffset="528" yOffset="-11"/>
   </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
 </glyph>

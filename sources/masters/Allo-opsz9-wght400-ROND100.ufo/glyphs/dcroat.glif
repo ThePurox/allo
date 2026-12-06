@@ -12,4 +12,10 @@
     <component base="d"/>
     <component base="crossbar" xOffset="453" yOffset="559"/>
   </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
 </glyph>
